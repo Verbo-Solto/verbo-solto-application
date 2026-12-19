@@ -1,0 +1,67 @@
+site_name: Documentação Verbo Solto
+site_description: Documentação do Verbo Solto, plataforma web de publicação de obras literárias de escritores independentes cearenses.
+site_url: https://verbo-solto.github.io/verbo-solto-application/
+repo_url: https://github.com/Verbo-Solto/verbo-solto-application
+repo_name: Verbo-Solto/verbo-solto-application
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Mudar para o modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Mudar para o modo claro
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/feather
+  features:
+    - navigation.footer
+    - navigation.top
+    - navigation.sections
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Documentação:
+      - Requisitos de Software: requisitos.md
+      - Casos de Uso: casos-de-uso.md
+      - Histórias de Usuário: historias-de-usuario.md
+      - Arquitetura e Tecnologias: arquitetura.md
+      - API REST: api.md
+  - Guias:
+      - Como executar: como-executar.md
+      - Protótipos: prototipos.md
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
